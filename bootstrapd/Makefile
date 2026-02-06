@@ -4,7 +4,6 @@ THEOS_PACKAGE_SCHEME = roothide
 
 FINALPACKAGE ?= 1
 DEBUG ?= 0
-GO_EASY_ON_ME = 1
 
 include $(THEOS)/makefiles/common.mk
 

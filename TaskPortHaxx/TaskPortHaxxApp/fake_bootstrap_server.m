@@ -7,7 +7,7 @@
 
 @import Darwin;
 @import Foundation;
-@import XPC;
+#import <xpc/xpc.h>
 #import <bsm/audit.h>
 #import "Header.h"
 

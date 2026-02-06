@@ -5,7 +5,7 @@
 #include <limits.h>
 #include <spawn.h>
 #include "filelog.h"
-#include "_ASSERT.h"
+#include "_ASSERT_X.h"
 
 extern char*const* environ;
 

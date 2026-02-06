@@ -23,6 +23,7 @@
 const char* __strip_file = nullptr;
 
 #include <algorithm>
+#include <cassert>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>

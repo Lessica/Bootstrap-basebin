@@ -7,7 +7,7 @@
 
 @import Darwin;
 @import MachO;
-@import XPC;
+#import <xpc/xpc.h>
 #include <sys/wait.h>
 #import <IOKit/IOKitLib.h>
 #import "ProcessContext.h"
