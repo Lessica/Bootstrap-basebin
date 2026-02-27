@@ -11,7 +11,7 @@ appatch_CFLAGS = -fobjc-arc -I../common $(shell pkg-config --cflags libcrypto) $
 appatch_CFLAGS += -Wno-module-import-in-extern-c
 appatch_CFLAGS += -Wno-vla-cxx-extension
 appatch_CCFLAGS = -std=c++11
-appatch_LDFLAGS = -L../common/lib -lcommon -lchoma -lcrypto -lplist-2.0
+appatch_LDFLAGS = -L../common/lib -lcommon -dead_strip -lchoma -lcrypto -lplist-2.0
 appatch_CODESIGN_FLAGS = -Sentitlements.plist
 appatch_INSTALL_PATH = /basebin/
 

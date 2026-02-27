@@ -27,13 +27,6 @@
 		<string>com.apple.osanalytics.osanalyticshelper</string>
 		<string>com.apple.managedconfiguration.profiled</string>
 	</array>
-	<key>com.apple.security.exception.iokit-user-client-class</key>
-	<array>
-		<string>IOMedia</string>
-		<string>IOHIDLibUserClient</string>
-		<string>AGXDeviceUserClient</string>
-		<string>IOSurfaceRootUserClient</string>
-	</array>
 	<key>com.apple.security.exception.sysctl.read-only</key>
 	<array>
 		<string>kern.bootargs</string>
